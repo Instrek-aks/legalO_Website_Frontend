@@ -12,8 +12,8 @@ import {
 const events = [
   {
     id: 1,
-    title: "Legal Olympiad 2.0",
-    date: "18 Oct 2026",
+    title: "Legal Olympiad 3.0",
+    date: "March 2027",
     time: "10AM",
     location: "Across India (Online)",
     image: "/event3.webp",

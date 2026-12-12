@@ -17,7 +17,7 @@ const Footer = () => {
 
           <div>
             <h5>THE EXAM</h5>
-            <a href="https://app.legalolympiad.com/exam/registration">Register for 2.0</a>
+            <a href="https://app.legalolympiad.com/exam/registration">Register for 3.0</a>
             <a href="https://app.legalolympiad.com/exam/syllabus">Syllabus</a>
             <a href="#benefits">What you get</a>
             <a href="#faq">FAQs</a>
