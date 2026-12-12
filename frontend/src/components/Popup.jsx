@@ -497,13 +497,13 @@ export default function WelcomePopup({ isOpen: controlledIsOpen, onClose: contro
 
                 {/* 3. Heading */}
                 <DialogPrimitive.Title className="lo-h" id="loTitle">
-                  Legal Olympiad <em>3.0</em>
+                  Legal Olympiad <em>2.0</em>
                 </DialogPrimitive.Title>
 
                 {/* 4. Pulsing Date Badge */}
                 <div className="lo-date">
                   <span className="lo-dot"></span>
-                  March 2027
+                  Sunday, 15 November 2026, 12pm - 2pm
                 </div>
 
                 {/* 5. Subtitle */}
