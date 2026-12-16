@@ -16,7 +16,7 @@ export default function WelcomePopup({ isOpen, onClose }) {
           borderRadius: "14px",
         }}
       >
-        <DialogTitle className="sr-only">Legal Olympiad 2.0</DialogTitle>
+        <DialogTitle className="sr-only">Legal Olympiad 3.0</DialogTitle>
 
         {/* Close Button - Top Right with Gold Circle Border */}
         <button
@@ -43,16 +43,16 @@ export default function WelcomePopup({ isOpen, onClose }) {
             />
           </div>
 
-          {/* Headline: Legal Olympiad 2.0 (White text for Legal Olympiad) */}
+          {/* Headline: Legal Olympiad 3.0 (White text for Legal Olympiad) */}
           <h2 className="font-serif font-bold text-[24px] sm:text-[28px] text-white leading-tight tracking-wide">
-            Legal Olympiad <span className="font-serif font-bold text-[#d4a017]">2.0</span>
+            Legal Olympiad <span className="font-serif font-bold text-[#d4a017]">3.0</span>
           </h2>
 
           {/* Sub-details */}
           <div className="flex flex-col items-center gap-1.5 my-0.5">
             {/* Date */}
             <p className="font-sans font-bold text-white text-[19px] sm:text-[22px] tracking-wide">
-              18th Oct 2026
+              March 2027
             </p>
 
             {/* Mode */}
