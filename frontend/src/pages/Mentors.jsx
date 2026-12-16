@@ -232,8 +232,8 @@ const Mentors = () => {
               fontWeight: 500,
             }}
           >
-            <strong style={{ color: "#E5C268", fontWeight: 700 }}>Legal Olympiad 2.0</strong>
-            {" - Sunday, 15 November 2026, 12pm - 2pm - ₹499 - open to every law student and CLAT aspirant in India"}
+            <strong style={{ color: "#E5C268", fontWeight: 700 }}>Legal Olympiad 3.0</strong>
+            {" - March 2027 - ₹499 - open to every law student and CLAT aspirant in India"}
           </div>
           <button
             onClick={() => setShowBanner(false)}

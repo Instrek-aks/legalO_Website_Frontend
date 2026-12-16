@@ -147,8 +147,8 @@ export default function FAQsPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--ivory)" }}>
       <SEOHead
-        title="Frequently Asked Questions - Legal Olympiad 2.0"
-        description="All your questions about Legal Olympiad 2.0 answered - eligibility, exam pattern, results, certificates, payment, and more. India's national benchmark exam for law students."
+        title="Frequently Asked Questions - Legal Olympiad 3.0"
+        description="All your questions about Legal Olympiad 3.0 answered - eligibility, exam pattern, results, certificates, payment, and more. India's national benchmark exam for law students."
         keywords="legal olympiad faqs, legal olympiad questions, law exam eligibility, legal olympiad results, legal olympiad certificate"
         url="https://legalolympiad.com/faqs"
       />
@@ -161,7 +161,7 @@ export default function FAQsPage() {
           style={{ maxWidth: "760px", textAlign: "center" }}
         >
           <div className="eyebrow" style={{ color: "var(--gilt)" }}>
-            Legal Olympiad 2.0
+            Legal Olympiad 3.0
           </div>
           <h1
             style={{
@@ -182,7 +182,7 @@ export default function FAQsPage() {
               marginBottom: "8px",
             }}
           >
-            Sunday, 15 November 2026&nbsp;&nbsp;|&nbsp;&nbsp;Online and
+            March 2027&nbsp;&nbsp;|&nbsp;&nbsp;Online and
             proctored&nbsp;&nbsp;|&nbsp;&nbsp;Rs 499&nbsp;&nbsp;|&nbsp;&nbsp;Open
             to every law student in India and to CLAT aspirants
           </p>

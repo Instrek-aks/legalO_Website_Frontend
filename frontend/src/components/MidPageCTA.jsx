@@ -4,7 +4,7 @@ const MidPageCTA = () => {
       <div className="wrap">
         <div className="band reveal">
           <div className="jaali"></div>
-          <h2>15 November 2026, 12pm - 2pm</h2>
+          <h2>March 2027</h2>
           <p>
             Two minutes to register. ₹499. One rank that follows you for the rest of
             your career.
@@ -15,7 +15,7 @@ const MidPageCTA = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Register for Legal Olympiad 2.0 →
+            Register for Legal Olympiad 3.0 →
           </a>
         </div>
       </div>

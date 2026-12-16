@@ -10,7 +10,7 @@ const Header = () => {
         <a href="#top" className="flex items-center gap-2">
           <img
             src="/images/img_1.png"
-            alt="Legal Olympiad 2.0 Logo"
+            alt="Legal Olympiad 3.0 Logo"
           />
         </a>
 
